@@ -64,7 +64,7 @@ BitLocker recovery events are among the most urgent and sensitive tickets a help
 
 Navigate to **Control Panel > System and Security > BitLocker Drive Encryption**. Observe the current encryption status of the operating system drive before making any changes.
 
-<img width="809" height="588" alt="01 bitlocker off baseline" src="images/01-bitlocker-off-baseline.jpg" />
+<img width="809" height="588" alt="01 bitlocker off baseline" src="01-bitlocker-off-baseline.jpg" />
 
 
 > **Highlighted:** The status reads C: BitLocker off in red. This is the unprotected baseline state. A laptop in this state that is lost or stolen allows anyone to read all files by removing the drive and connecting it to another machine. This is the risk BitLocker is designed to prevent.
@@ -77,7 +77,7 @@ Navigate to **Control Panel > System and Security > BitLocker Drive Encryption**
 
 Click **Turn on BitLocker** next to the C: drive. BitLocker will ask how you want to back up the recovery key before encryption begins. This step is critical because if the recovery key is lost, the encrypted drive cannot be unlocked and all data is permanently inaccessible.
 
-<img width="620" height="482" alt="02 recovery key back up options " src="images/02-recovery-key-backup-options.jpg" />
+<img width="620" height="482" alt="02 recovery key back up options " src="02-recovery-key-backup-options.jpg" />
 
 
 > **Highlighted:** Save to a file was selected for this lab. The file was saved to the VMware Shared Folder (Z:) which is external to the encrypted C: drive. Saving the recovery key to the same drive being encrypted would make it inaccessible at the exact moment it is needed. The file must always be on a separate device, a network location or a cloud system.
@@ -90,7 +90,7 @@ Click **Turn on BitLocker** next to the C: drive. BitLocker will ask how you wan
 
 After the recovery key is backed up, BitLocker begins encrypting the drive. The encryption progress window shows a percentage and a progress bar.
 
-![BitLocker encryption progress at 66.3%](images/03-bitlocker-encryption-progress.jpg)
+![BitLocker encryption progress at 66.3%](03-bitlocker-encryption-progress.jpg)
 
 
 
@@ -111,7 +111,7 @@ BitLocker displays a completion dialog when the full drive has been encrypted. T
 
 Navigate to the location where the recovery key file was saved and confirm it is present. In this lab it was saved to the VMware Shared Folder on Z: — a location external to the encrypted drive.
 
-<img width="1365" height="722" alt="05 recovery key saved location" src="images/04-recovery-key-file-location-redacted.jpg" />
+<img width="1365" height="722" alt="05 recovery key saved location" src="04-recovery-key-file-location-redacted.jpg" />
 
 
 > **Security note - Screenshot handling:** The recovery key file contains a partial Key ID and was redacted in this screenshot. This is the correct practice for any documentation published to a public repository.
@@ -126,7 +126,7 @@ Navigate to the location where the recovery key file was saved and confirm it is
 
 Return to Control Panel > BitLocker Drive Encryption and confirm the status has changed from Off to On.
 
-<img width="809" height="588" alt="06 bitlocker on confirmed" src="images/05-bitlocker-protection-enabled.jpg" />
+<img width="809" height="588" alt="06 bitlocker on confirmed" src="05-bitlocker-protection-enabled.jpg" />
 
 
 > **Highlighted:**
